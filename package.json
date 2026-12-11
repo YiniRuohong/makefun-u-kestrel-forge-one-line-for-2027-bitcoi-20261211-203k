@@ -1,0 +1,13 @@
+{
+  "name": "makefun-u-kestrel-forge-one-line-for-2027-bitcoi-20261211-203k",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One honest, checkable line about Bitcoin and AI agents in 2027, written by a Node program.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
